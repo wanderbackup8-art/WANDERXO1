@@ -1,0 +1,857 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Dancing+Script:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600;1,700&display=swap');
+
+.bach-page-body {
+    font-family: 'Cormorant Garamond', serif;
+    background: repeating-linear-gradient(90deg,
+            hsla(161, 11%, 71%, 0.859) 0px,
+            hsl(160, 33%, 81%) 20px,
+            hsl(170, 8%, 70%) 20px,
+            hsl(170, 2%, 49%) 40px);
+}
+
+.page {
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+/* HERO */
+.hero {
+    margin-top: 100px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 628px;
+}
+
+.heroContent {
+    text-align: center;
+    padding: 5rem 1.5rem;
+}
+
+.heroTitle {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 6rem);
+    color: hsl(215, 45%, 35%);
+    letter-spacing: 0.05em;
+}
+
+.btnOutline {
+    position: relative;
+    border: 1px solid #222;
+    background: transparent;
+    padding: 0.75rem 2rem;
+    margin: 1rem;
+    cursor: pointer;
+    text-transform: uppercase;
+    overflow: hidden;
+    z-index: 1;
+    transition: color 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btnOutline::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: #67cbb4;
+    transition: left 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+    z-index: -1;
+}
+
+.btnOutline:hover {
+    color: #1a1a1a;
+    border-color: #ffffff;
+}
+
+.btnOutline:hover::before {
+    left: 0;
+}
+
+/* SECTIONS */
+.section {
+    padding: 5rem 1.5rem;
+}
+
+.sectionInner {
+    max-width: 64rem;
+    margin: auto;
+}
+
+.center {
+    text-align: center;
+}
+
+.sectionHeading {
+    font-family: 'Playfair Display', serif;
+    letter-spacing: 0.15em;
+    margin-bottom: 3rem;
+}
+
+.scriptLabel {
+    font-family: 'Dancing Script', cursive;
+    font-size: 2rem;
+}
+
+/* MOODBOARD */
+.moodboard {
+    position: relative;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.moodboardBg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.moodboardOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.4);
+}
+
+.moodboardContent {
+    position: relative;
+    text-align: center;
+    padding: 10rem 1.5rem;
+    z-index: 1;
+}
+
+.moodboardTitle {
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(3rem, 8vw, 8rem);
+    color: white;
+    text-shadow: 0 4px 15px rgba(226, 223, 16, 0.922);
+    animation: moodFadeIn 1.8s cubic-bezier(0.23, 1, 0.32, 1) forwards;
+    letter-spacing: 0.02em;
+}
+
+@keyframes moodFadeIn {
+    0% {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    100% {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* WELCOME */
+.welcome {
+    position: relative;
+    min-height: 60vh;
+}
+
+.welcomeBg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.welcomeOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 200, 200, 0.4);
+}
+
+.welcomeText {
+    position: relative;
+    text-align: center;
+    font-family: 'Dancing Script', cursive;
+    font-size: clamp(2rem, 6vw, 4.5rem);
+    color: white;
+    padding: 5rem 1.5rem;
+}
+
+/* ITINERARY */
+.itineraryDay {
+    position: relative;
+    min-height: 80vh;
+}
+
+.itineraryBg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.itineraryOverlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.7);
+}
+
+.itineraryContent {
+    position: relative;
+    padding: 5rem 1.5rem;
+    max-width: 64rem;
+    margin: auto;
+}
+
+.itineraryTheme {
+    font-family: 'Dancing Script', cursive;
+    font-size: 1.25rem;
+    color: hsl(350, 30%, 65%);
+    margin-top: 1.5rem;
+}
+
+.itineraryTitle {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    color: #000000;
+    margin-bottom: 1rem;
+}
+
+.itineraryDesc {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.25rem;
+    color: #000000;
+    margin-bottom: 2.5rem;
+    max-width: 600px;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+/* PRICING SECTION */
+.pricing-section {
+    padding: 3rem 5% 2.5rem;
+    position: relative;
+    /* Background handled by parent or image */
+}
+
+.pricing-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.pricing-card {
+    background: var(--white);
+    padding: 1.8rem 1.3rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    text-align: center;
+    transition: var(--transition);
+    position: relative;
+    border: 2px solid transparent;
+    flex: 1;
+    min-width: 250px;
+}
+
+.pricing-card:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-lg);
+}
+
+.pricing-card.early-bird {
+    background: linear-gradient(135deg, #fff5f7 0%, #ffe8ee 100%);
+    border-color: var(--primary);
+}
+
+.pricing-card.refund-policy {
+    background: linear-gradient(135deg, #fff9f9 0%, #ffebeb 100%);
+    border-color: #e74c3c;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.pricing-badge {
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: var(--white);
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+    font-weight: 800;
+    font-size: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    box-shadow: 0 4px 12px rgba(210, 54, 105, 0.3);
+}
+
+.pricing-icon {
+    font-size: 2.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.pricing-label {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: var(--secondary);
+    margin-bottom: 0.7rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.pricing-amount {
+    font-size: 2.2rem;
+    font-weight: 900;
+    color: var(--primary);
+    margin-bottom: 0.3rem;
+    line-height: 1;
+}
+
+.pricing-unit {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    font-weight: 600;
+    margin-bottom: 0.7rem;
+}
+
+.pricing-validity {
+    font-size: 0.75rem;
+    color: var(--primary-dark);
+    font-weight: 700;
+    background: rgba(210, 54, 105, 0.1);
+    padding: 0.35rem 0.7rem;
+    border-radius: 8px;
+    margin-top: 0.7rem;
+}
+
+.pricing-note {
+    font-size: 0.8rem;
+    color: #e74c3c;
+    font-weight: 600;
+    margin-top: 0.5rem;
+    line-height: 1.3;
+}
+
+@media (max-width: 768px) {
+    .pricing-container {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .pricing-card {
+        width: 100%;
+        max-width: 350px;
+    }
+}
+
+.itineraryTitle {
+    font-family: 'Dancing Script', cursive;
+    font-size: 3rem;
+    margin-bottom: 2rem;
+}
+
+.itineraryItem {
+    display: flex;
+    gap: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+.itineraryTime {
+    font-weight: bold;
+    min-width: 80px;
+}
+
+/* UNIQUE BACHELORETTE INCLUSIONS & EXCLUSIONS - IMMERSIVE GLASSMORPISM */
+.bach-details-section {
+    position: relative;
+    padding: 8rem 5% 7rem;
+    min-height: 80vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bach-details-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.bach-details-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom,
+            rgba(255, 245, 245, 0.7) 0%,
+            rgba(255, 240, 240, 0.5) 50%,
+            rgba(255, 245, 245, 0.7) 100%);
+    z-index: -1;
+}
+
+.bach-details-title {
+    position: relative;
+    z-index: 1;
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: #1a1a1a;
+    margin-bottom: 4rem;
+    font-weight: 700;
+    font-style: italic;
+    text-shadow: 0 2px 10px rgba(255, 255, 255, 0.5);
+}
+
+.bach-details-grid {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 3.5rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+}
+
+.bach-details-card {
+    background: rgba(255, 255, 255, 0.3);
+    /* Transparent for glass effect */
+    backdrop-filter: blur(25px) saturate(160%);
+    /* Strong glassy blur */
+    -webkit-backdrop-filter: blur(25px) saturate(160%);
+    padding: 4rem 3rem;
+    border-radius: 32px;
+    box-shadow:
+        0 8px 32px 0 rgba(31, 38, 135, 0.07),
+        /* Depth shadow */
+        inset 0 0 0 1px rgba(255, 255, 255, 0.4);
+    /* Glass border */
+    flex: 1;
+    min-width: 360px;
+    text-align: left;
+    transition: all 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+    border: none;
+}
+
+.bach-details-card:hover {
+    transform: translateY(-12px) scale(1.02);
+    background: rgba(255, 255, 255, 0.4);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+}
+
+.bach-card-header {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.bach-icon-wrap {
+    width: 54px;
+    height: 54px;
+    border-radius: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: white;
+}
+
+.inclusions .bach-icon-wrap {
+    background: linear-gradient(135deg, #f0a3a3 0%, var(--primary) 100%);
+    box-shadow: 0 8px 20px rgba(210, 54, 105, 0.3);
+}
+
+.exclusions .bach-icon-wrap {
+    background: linear-gradient(135deg, #95a5a6 0%, #2c3e50 100%);
+    box-shadow: 0 8px 20px rgba(44, 62, 80, 0.2);
+}
+
+.bach-card-header h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #1a1a1a;
+    letter-spacing: 0.03em;
+}
+
+.bach-details-list {
+    list-style: none;
+    padding: 0;
+}
+
+.bach-details-list li {
+    position: relative;
+    padding-left: 2.8rem;
+    margin-bottom: 1.8rem;
+    color: #000000;
+    font-size: 1.15rem;
+    line-height: 1.5;
+    font-family: 'Mulish', sans-serif;
+    font-weight: 600;
+}
+
+.bach-details-list li::before {
+    position: absolute;
+    left: 0;
+    top: 2px;
+}
+
+.inclusions .bach-details-list li::before {
+    content: '✦';
+    color: var(--primary);
+    font-size: 1.4rem;
+}
+
+.exclusions .bach-details-list li::before {
+    content: '⋄';
+    color: #7f8c8d;
+    font-size: 1.8rem;
+    top: -3px;
+}
+
+@media (max-width: 1024px) {
+    .bach-details-grid {
+        gap: 2rem;
+        padding: 0 2rem;
+    }
+
+    .bach-details-card {
+        min-width: 320px;
+        padding: 3rem 2rem;
+    }
+}
+
+@media (max-width: 900px) {
+    .bach-details-grid {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .bach-details-card {
+        width: 100%;
+        max-width: 500px;
+        min-width: auto;
+    }
+}
+
+/* UNIQUE BACHELORETTE BOOKING & CALL SECTION */
+.bach-contact-section {
+    position: relative;
+    padding: 8rem 5% 7rem;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bach-contact-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.bach-contact-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(160, 215, 206, 0.758), rgba(0, 0, 0, 0.242));
+    /* Darker overlay for better contrast on forms */
+    z-index: -1;
+}
+
+.bach-contact-grid {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    gap: 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    width: 100%;
+}
+
+.bach-contact-card {
+    background: rgba(255, 255, 255, 0.15);
+    /* Sleek glass */
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    padding: 4rem 3rem;
+    border-radius: 24px;
+    box-shadow:
+        0 15px 45px rgba(0, 0, 0, 0.2),
+        inset 0 0 0 1px rgba(255, 255, 255, 0.2);
+    flex: 1;
+    min-width: 380px;
+    color: white;
+    text-align: center;
+}
+
+.bach-contact-card h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    font-weight: 700;
+}
+
+.bach-contact-card p {
+    font-family: 'Mulish', sans-serif;
+    font-size: 1.1rem;
+    opacity: 0.9;
+    margin-bottom: 2.5rem;
+    line-height: 1.6;
+}
+
+.bach-form {
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+}
+
+.bach-form input,
+.bach-form select {
+    padding: 1rem 1.5rem;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    font-size: 1rem;
+    font-family: 'Mulish', sans-serif;
+    outline: none;
+    transition: all 0.3s ease;
+}
+
+.bach-form input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(210, 54, 105, 0.2);
+}
+
+.bach-btn-primary {
+    background: var(--primary);
+    color: white;
+    padding: 1.2rem;
+    border-radius: 12px;
+    border: none;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    margin-top: 1rem;
+    letter-spacing: 0.05em;
+}
+
+.bach-btn-primary:hover {
+    background: var(--primary-dark);
+    transform: translateY(-2px);
+    box-shadow: 0 10px 20px rgba(210, 54, 105, 0.3);
+}
+
+.bach-btn-outline {
+    background: transparent;
+    color: white;
+    padding: 1.2rem 2.5rem;
+    border-radius: 50px;
+    border: 2px solid white;
+    font-weight: 700;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.bach-btn-outline:hover {
+    background: white;
+    color: #333;
+    transform: translateY(-2px);
+}
+
+.bach-calendly-wrap {
+    margin-top: 2rem;
+}
+
+@media (max-width: 900px) {
+    .bach-contact-grid {
+        flex-direction: column;
+        align-items: center;
+        padding: 0 1.5rem;
+    }
+
+    .bach-contact-card {
+        width: 100%;
+        max-width: 500px;
+        min-width: auto;
+        padding: 3rem 2rem;
+    }
+}
+
+/* UNIQUE BACHELORETTE PRICING SECTION */
+.bach-pricing-section {
+    position: relative;
+    padding: 8rem 5% 7rem;
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.bach-pricing-bg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+.bach-pricing-overlay {
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.45);
+    /* Soft light overlay */
+    z-index: -1;
+}
+
+.bach-pricing-content {
+    position: relative;
+    z-index: 1;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.bach-pricing-header {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 6vw, 4rem);
+    color: #1a1a1a;
+    margin-bottom: 5rem;
+    line-height: 1.2;
+}
+
+.bach-pricing-header span {
+    display: block;
+    font-size: clamp(1.2rem, 3vw, 1.8rem);
+    font-family: 'Mulish', sans-serif;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    margin-top: 1rem;
+    font-weight: 300;
+}
+
+.bach-pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 2rem;
+    padding: 0 1rem;
+}
+
+.bach-pricing-card {
+    background: rgba(255, 255, 255, 0.6);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 3rem 2rem;
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    transition: all 0.4s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+}
+
+.bach-pricing-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(210, 54, 105, 0.1);
+    background: rgba(255, 255, 255, 0.8);
+}
+
+.bach-pricing-card.early-bird {
+    background: rgba(255, 255, 255, 0.7);
+    border: 2px solid rgba(210, 54, 105, 0.3);
+}
+
+.bach-badge {
+    position: absolute;
+    top: -15px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--primary);
+    color: white;
+    padding: 0.5rem 1.5rem;
+    border-radius: 50px;
+    font-size: 0.75rem;
+    font-weight: 800;
+    letter-spacing: 0.1em;
+    box-shadow: 0 4px 15px rgba(210, 54, 105, 0.4);
+}
+
+.bach-price-label {
+    font-family: 'Mulish', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #4a4a4a;
+    margin-bottom: 1.5rem;
+}
+
+.bach-price-amount {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: var(--primary);
+    margin-bottom: 0.5rem;
+    font-weight: 700;
+}
+
+.bach-price-unit {
+    font-family: 'Mulish', sans-serif;
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.bach-price-note {
+    background: rgba(210, 54, 105, 0.07);
+    color: var(--primary);
+    padding: 0.6rem 1rem;
+    border-radius: 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    font-family: 'Mulish', sans-serif;
+}
+
+@media (max-width: 768px) {
+    .bach-pricing-grid {
+        grid-template-columns: 1fr;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .bach-pricing-header {
+        margin-bottom: 3.5rem;
+    }
+
+    /* Moodboard mobile fixes */
+    .moodboard {
+        min-height: 60vh;
+    }
+
+    .moodboardContent {
+        padding: 5rem 1rem;
+    }
+
+    .moodboardTitle {
+        font-size: clamp(2.5rem, 12vw, 5rem);
+        line-height: 1.2;
+        word-break: break-word;
+    }
+}
